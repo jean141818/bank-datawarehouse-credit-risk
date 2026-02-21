@@ -19,8 +19,10 @@ The warehouse follows a star schema:
 * **Dim_LoanQuality**: loan_quality
 * **Dim_RepayMode**: repay_mode
 
+
+
 ## 📊 Star Schema Diagram
-*(Include your diagram here by placing it in the docs folder and linking it: `![Star Schema](docs/star_schema.png)`)*
+![Star Schema](docs/Schema.png)
 
 ## 🔄 ETL Process
 The ETL pipeline was built using Python and performs:
